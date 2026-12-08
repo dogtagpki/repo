@@ -4,8 +4,8 @@
   <artifactId>pki-parent</artifactId>
   <versioning>
     <versions>
-      <version>12.0.0-SNAPSHOT</version>
+      <version>11.9.2-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261208201708</lastUpdated>
+    <lastUpdated>20261208234635</lastUpdated>
   </versioning>
 </metadata>
